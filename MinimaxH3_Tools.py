@@ -318,6 +318,6 @@ NODE_CLASS_MAPPINGS = {
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "minimax_h3_prompt_greek": "H3 Prompt Translate Simple",
+    "MiniMaxH3_FolderLora": "MiniMax H3 Folder LoRA",
     "MiniMaxH3_BaseModel": "MiniMaxH3 Base Model"
 }
